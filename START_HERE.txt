@@ -1,0 +1,18 @@
+INFS3201 Assignment 5
+
+Run the application:
+1. Install Node.js 22.23 or newer and start MongoDB.
+2. Open a terminal in this folder and run npm ci.
+3. Copy .env.example to .env and set the MongoDB connection and database.
+4. For an empty test database, run npm run seed. Skip this on an existing Assignment 4 database.
+5. Run npm run setup:ethereal to create temporary test SMTP settings.
+6. Run npm start and open http://localhost:8000.
+
+Accounts are listed in users.md. The staff account is staff@laundry.example / Staff123!.
+
+Before submission:
+- Review the supporting declaration in evidence/Disclouser.pdf.
+- Read GITHUB_STEPS.md and upload the final source yourself.
+- Include your actual repository URL in the D2L submission comments.
+
+The evidence PDF is in evidence/Assignment_5_Evidence_60099038.pdf.
